@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="John Ijato - AI and Machine Learning Engineer exploring deep learning, computer vision, intelligent systems and applied AI research.">
+  <meta name="author" content="John Ijato">
+  <meta name="theme-color" content="#0b1020">
+
+  <title>John Ijato | AI Research & Engineering</title>
+
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #121a2d;
+      --text: #edf2ff;
+      --muted: #a2aec5;
+      --accent: #68d5c2;
+      --border: #26334a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: white;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: .9rem;
+    }
+
+    .hero {
+      padding: 110px 0 85px;
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: .8rem;
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 7vw, 5rem);
+      line-height: 1.12;
+      margin: 20px 0;
+      letter-spacing: -2px;
+    }
+
+    .hero h2 {
+      color: var(--accent);
+      font-size: clamp(1.2rem, 3vw, 1.8rem);
+      font-weight: 500;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin: 25px 0;
+      max-width: 720px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .btn {
+      padding: 12px 22px;
+      border: 1px solid var(--accent);
+      border-radius: 7px;
+      font-weight: 700;
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      color: #07131a;
+    }
+
+    section {
+      padding: 65px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-label {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: .78rem;
+      font-weight: 700;
+    }
+
+    h3 {
+      font-size: 2rem;
+      margin: 12px 0 25px;
+    }
+
+    .intro {
+      color: var(--muted);
+      max-width: 800px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+    }
+
+    .card h4 {
+      color: var(--accent);
+      margin-bottom: 12px;
+      font-size: 1.1rem;
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      font-size: .94rem;
+    }
+
+    .card ul {
+      padding-left: 18px;
+    }
+
+    .project-link {
+      display: inline-block;
+      margin-top: 15px;
+      font-weight: 700;
+    }
+
+    .contact {
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    footer {
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      text-align: center;
+      font-size: .85rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 75px 0;
+      }
+
+      .nav-links {
+        gap: 12px;
+      }
+
+      h1 {
+        letter-spacing: -1px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="brand" href="#">JOHN IJATO.</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="container">
+    <div class="hero">
+      <span class="eyebrow">AI Research & Engineering</span>
+
+      <h1>John Ijato</h1>
+
+      <h2>Exploring Intelligence. Engineering AI.</h2>
+
+      <p>
+        Software Engineer and Machine Learning practitioner
+        exploring the science and engineering behind intelligent
+        systems, machine learning models, deep learning and
+        computer vision.
+      </p>
+
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore My Work</a>
+        <a class="btn" href="https://github.com/saintsmile001">
+          GitHub Profile
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <span class="section-label">01 / About Me</span>
+      <h3>Building Beyond Software</h3>
+
+      <p class="intro">
+        I am John Ijato, with an academic background in Physics
+        and Electronics and professional experience in software
+        engineering, automation and applied AI.
+
+        My growing research interests focus on understanding
+        intelligent models, investigating their mathematical
+        foundations, implementing algorithms and evaluating
+        machine learning systems.
+
+        I am particularly interested in the intersection of
+        theoretical understanding, computational experimentation
+        and practical AI applications.
+      </p>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="container">
+      <span class="section-label">02 / Research Interests</span>
+      <h3>Areas I Explore</h3>
+
+      <div class="grid">
+        <div class="card">
+          <h4>Machine Learning</h4>
+          <p>
+            Learning algorithms, predictive modelling,
+            optimization, evaluation and generalization.
+          </p>
+        </div>
+
+        <div class="card">
+          <h4>Deep Learning</h4>
+          <p>
+            Neural network architectures, CNNs, transformers,
+            model training and experimentation.
+          </p>
+        </div>
+
+        <div class="card">
+          <h4>Computer Vision</h4>
+          <p>
+            Image classification, object detection,
+            segmentation and visual intelligence.
+          </p>
+        </div>
+
+        <div class="card">
+          <h4>AI Model Research</h4>
+          <p>
+            Model architectures, fine-tuning, inference,
+            efficiency and performance evaluation.
+          </p>
+        </div>
+
+        <div class="card">
+          <h4>Natural Language Processing</h4>
+          <p>
+            Language models, embeddings, semantic search,
+            RAG and intelligent agents.
+          </p>
+        </div>
+
+        <div class="card">
+          <h4>Applied AI</h4>
+          <p>
+            Translating research and machine learning
+            capabilities into practical intelligent systems.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <span class="section-label">03 / Projects & Research</span>
+      <h3>Selected Technical Work</h3>
+
+      <p class="intro">
+        I document my implementations, experiments,
+        research explorations and engineering projects
+        through GitHub repositories.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h4>AI Trader Research</h4>
+          <p>
+            Quantitative research, historical market data,
+            backtesting, statistical evaluation and
+            reproducible experimentation.
+          </p>
+          <a class="project-link"
+             href="https://github.com/saintsmile001">
+            Explore repositories →
+          </a>
+        </div>
+
+        <div class="card">
+          <h4>Machine Learning Projects</h4>
+          <p>
+            Implementations, algorithm experiments,
+            model evaluation and data science projects.
+          </p>
+          <a class="project-link"
+             href="https://github.com/saintsmile001">
+            Explore repositories →
+          </a>
+        </div>
+
+        <div class="card">
+          <h4>Applied AI Systems</h4>
+          <p>
+            Intelligent applications, AI integrations,
+            automation and practical software systems.
+          </p>
+          <a class="project-link"
+             href="https://github.com/saintsmile001">
+            Explore repositories →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <span class="section-label">04 / Technical Toolkit</span>
+      <h3>Technologies & Tools</h3>
+
+      <div class="grid">
+        <div class="card">
+          <h4>Programming</h4>
+          <p>Python, Java, JavaScript, TypeScript</p>
+        </div>
+
+        <div class="card">
+          <h4>Machine Learning</h4>
+          <p>Scikit-learn, PyTorch, TensorFlow, NumPy, Pandas</p>
+        </div>
+
+        <div class="card">
+          <h4>AI Engineering</h4>
+          <p>LLMs, RAG, AI Agents, Model Integration</p>
+        </div>
+
+        <div class="card">
+          <h4>Software Engineering</h4>
+          <p>React, Next.js, Vue.js, Node.js, Spring Boot</p>
+        </div>
+
+        <div class="card">
+          <h4>Data & Infrastructure</h4>
+          <p>PostgreSQL, MySQL, Docker, Git, AWS</p>
+        </div>
+
+        <div class="card">
+          <h4>Computer Vision</h4>
+          <p>OpenCV, Image Processing, Neural Networks</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container contact">
+      <span class="section-label">05 / Connect</span>
+      <h3>Let's Explore What's Possible</h3>
+
+      <p class="intro">
+        I welcome conversations and collaborations around
+        AI research, machine learning, deep learning,
+        computer vision, intelligent systems and software
+        engineering.
+      </p>
+
+      <div class="actions" style="justify-content:center">
+        <a class="btn primary"
+           href="https://github.com/saintsmile001">
+          GitHub
+        </a>
+
+        <a class="btn"
+           href="https://www.linkedin.com/in/john-ijato1/">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    © <span id="year"></span> John Ijato.
+    Exploring the Science. Engineering the Intelligence.
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
